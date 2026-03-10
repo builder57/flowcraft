@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FlowCraft Resin Studio</title>
+
+<!-- External Files -->
+
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+<!-- ================= DEMO NOTICE ================= -->
+
+<div class="demo-banner">
+⚠ DEMO RESIN ART STORE — CART FOR DEMONSTRATION PURPOSES ONLY
+</div>
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="navbar">
+
+<div class="logo">FlowCraft Resin Studio</div>
+
+<nav>
+
+<a href="#home">Home</a> <a href="#shop">Shop</a> <a href="#gallery">Gallery</a> <a href="#reviews">Reviews</a> <a href="#cart">Cart</a>
+
+</nav>
+
+<div class="cart-icon">
+🛒 <span id="cart-count">0</span>
+</div>
+
+</header>
+
+<!-- ================= HERO SECTION ================= -->
+
+<section id="home" class="hero">
+
+<h1>Fluid Resin Art Creations</h1>
+
+<p>Handmade resin pieces inspired by flowing colors and ocean waves.</p>
+
+<button onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">
+Explore Shop
+</button>
+
+</section>
+
+<!-- ================= SHOP ================= -->
+
+<section id="shop" class="shop">
+
+<h2>Shop Resin Creations</h2>
+
+<div class="product-grid">
+
+<div class="product-card" data-name="Ocean Wave Coaster" data-price="399">
+
+<img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa">
+
+<h3>Ocean Wave Coaster</h3>
+
+<p>₹399</p>
+
+<button class="add-cart">Add to Cart</button>
+
+</div>
+
+<div class="product-card" data-name="Galaxy Resin Tray" data-price="999">
+
+<img src="https://images.unsplash.com/photo-1581092918484-8313b2f5b0b1">
+
+<h3>Galaxy Resin Tray</h3>
+
+<p>₹999</p>
+
+<button class="add-cart">Add to Cart</button>
+
+</div>
+
+<div class="product-card" data-name="Floral Resin Pendant" data-price="499">
+
+<img src="https://images.unsplash.com/photo-1512499617640-c74ae3a79d37">
+
+<h3>Floral Resin Pendant</h3>
+
+<p>₹499</p>
+
+<button class="add-cart">Add to Cart</button>
+
+</div>
+
+<div class="product-card" data-name="Resin Wall Clock" data-price="1499">
+
+<img src="https://images.unsplash.com/photo-1582582429416-55e6b14f6b1a">
+
+<h3>Resin Wall Clock</h3>
+
+<p>₹1499</p>
+
+<button class="add-cart">Add to Cart</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= GALLERY ================= -->
+
+<section id="gallery" class="gallery">
+
+<h2>Resin Art Gallery</h2>
+
+<p>Inspired by fluid pigments and organic shapes.</p>
+
+<div class="gallery-grid">
+
+<img src="https://images.unsplash.com/photo-1525904097878-94fb15835963">
+<img src="https://images.unsplash.com/photo-1529336953121-ad5a0d43d0d2">
+<img src="https://images.unsplash.com/photo-1520975682031-c9c4f1f1f0d5">
+
+</div>
+
+</section>
+
+<!-- ================= REVIEWS ================= -->
+
+<section id="reviews" class="reviews">
+
+<h2>Customer Reviews</h2>
+
+<p class="demo-note">Reviews shown below are for demo purposes.</p>
+
+<div class="review">
+⭐ ⭐ ⭐ ⭐ ⭐ – Beautiful resin work!
+</div>
+
+<div class="review">
+⭐ ⭐ ⭐ ⭐ – Loved the coaster set.
+</div>
+
+</section>
+
+<!-- ================= CART ================= -->
+
+<section id="cart" class="cart">
+
+<h2>Your Cart</h2>
+
+<div id="cart-items"></div>
+
+<h3>Total: ₹<span id="cart-total">0</span></h3>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<p>© 2026 FlowCraft Resin Studio</p>
+
+<p>Designed by - Livanika.designs</p>
+
+</footer>
+
+</body>
+</html>
